@@ -1,1 +1,18 @@
-Welcome to the frontend-applications wiki!
+# Assignment Frontend Applications
+
+Create a client-side application in JavaScript which dynamically renders data to views using either a front-end framework or system created by you. Reflect on the merits and costs of frameworks together.
+
+# Daily Look Back
+
+I want to keep this page up to date with my everyday work, struggles and progress. I will do this on a daily dose basis, so whenever I am finished with my day I will take a couple minutes to write myself a story to read back the next day.
+
+## Tuesday 15 Okt 2019
+
+This day we got introduced with the assignment and what we needed to do. The day started with a reminder and an wake up call in what we did in **Project Tech** After that we needed choose a framework that we wanted to work with. I went with the Svelte framework. The rest of the day I did research on different opinions from developers about the framework and tried out the tutorial. At the end of the day I started to setup the boilerplate for my project. #newproject #excited #scared
+
+## Wednesday 16 Okt 2019
+
+This day we had free time to work on the project and no lectures in the morning. The only thing we had was a pitch talk with the commissioner about our concept and if this will work. So in the morning I tried to figure out a concept that I could use for this project. After the pitch talk I got some feedback on my concept and then I wanted to change it up but didn't know how. So the rest of the day I worked on my concept and finally came up with a good concept that I can use for this project. #longday #brainfarts #struggles
+
+## Thursday 17 Okt 2019
+
