@@ -7,10 +7,11 @@
   * [Style Guide](https://github.com/RooyyDoe/frontend-applications/wiki/Style-Guide)
   * [Idea inspiration](https://github.com/RooyyDoe/frontend-applications/wiki/Idea-inspiration)
   * [Japanse Culture](https://github.com/RooyyDoe/frontend-applications/wiki/Japanse-Culture)
-* [**Concept**](https://github.com/RooyyDoe/frontend-applications/wiki/Concept)
+* Concept
+  * [Concept idea](https://github.com/RooyyDoe/frontend-applications/wiki/Idea-inspiration)
   * [Requirements](https://github.com/RooyyDoe/frontend-applications/wiki/Requirements)
   * [Wireframes](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
-* [**Tech**](https://github.com/RooyyDoe/frontend-applications/wiki/Tech)
+* Tech
   * [Sparql](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
   * [Svelte](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
   * [Visual Studio Code](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
