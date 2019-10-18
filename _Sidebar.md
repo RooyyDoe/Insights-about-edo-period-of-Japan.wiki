@@ -4,7 +4,6 @@
 * Research
   * [Framework Research (Svelte)](https://github.com/RooyyDoe/frontend-applications/wiki/Framework-research-(Svelte))
   * [Boilerplate Research](https://github.com/RooyyDoe/frontend-applications/wiki/Boilerplate-research)
-  * [Style Guide](https://github.com/RooyyDoe/frontend-applications/wiki/Style-Guide)
   * [Idea inspiration](https://github.com/RooyyDoe/frontend-applications/wiki/Idea-inspiration)
   * [Japanse Culture](https://github.com/RooyyDoe/frontend-applications/wiki/Japanse-Culture)
 * Concept
