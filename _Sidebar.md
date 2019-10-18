@@ -1,7 +1,7 @@
 * [**Home**](https://github.com/RooyyDoe/frontend-applications/wiki)
 * [**Debrief**](https://github.com/RooyyDoe/frontend-applications/wiki/Debrief)
 * [**Rubric**](https://github.com/RooyyDoe/frontend-applications/wiki/Rubric)
-* [**Research**]()
+* Research
   * [Framework Research (Svelte)](https://github.com/RooyyDoe/frontend-applications/wiki/Framework-research-(Svelte))
   * [Boilerplate Research](https://github.com/RooyyDoe/frontend-applications/wiki/Boilerplate-research)
   * [Style Guide](https://github.com/RooyyDoe/frontend-applications/wiki/Style-Guide)
