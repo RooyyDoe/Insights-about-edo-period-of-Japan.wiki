@@ -2,7 +2,7 @@
 * [**Debrief**](https://github.com/RooyyDoe/frontend-applications/wiki/Debrief)
 * [**Rubric**](https://github.com/RooyyDoe/frontend-applications/wiki/Rubric)
 * [**Research**](https://github.com/RooyyDoe/frontend-applications/wiki/Research)
-  * [Framework Research (Svelte)](https://github.com/RooyyDoe/frontend-applications/wiki/Competitor-Analysis)
+  * [Framework Research (Svelte)](https://github.com/RooyyDoe/frontend-applications/wiki/Framework-research-(Svelte))
   * [Boilerplate Research](https://github.com/RooyyDoe/frontend-applications/wiki/Moodboard)
   * [Style Guide](https://github.com/RooyyDoe/frontend-applications/wiki/Style-Guide)
   * [Idea inspiration](https://github.com/RooyyDoe/frontend-applications/wiki/Persona)
