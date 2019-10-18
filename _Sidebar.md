@@ -8,7 +8,7 @@
   * [Idea inspiration](https://github.com/RooyyDoe/frontend-applications/wiki/Idea-inspiration)
   * [Japanse Culture](https://github.com/RooyyDoe/frontend-applications/wiki/Japanse-Culture)
 * Concept
-  * [Concept idea](https://github.com/RooyyDoe/frontend-applications/wiki/Idea-inspiration)
+  * [Concept idea](https://github.com/RooyyDoe/frontend-applications/wiki/Concept-idea)
   * [Requirements](https://github.com/RooyyDoe/frontend-applications/wiki/Requirements)
   * [Wireframes](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
 * Tech
