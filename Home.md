@@ -2,6 +2,8 @@
 
 Create a client-side application in JavaScript which dynamically renders data to views using either a front-end framework or system created by you. Reflect on the merits and costs of frameworks together.
 
+![Frontend Applications](https://camo.githubusercontent.com/0673bbb828cbde34193a7b4aaae4106f8bd109d6/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f636d64612d74742f6c6f676f4036623831306166612f62616e6e65722d66726f6e74656e642d6170706c69636174696f6e732e737667)
+
 # Daily Look Back
 
 I want to keep this page up to date with my everyday work, struggles and progress. I will do this on a daily dose basis, so whenever I am finished with my day I will take a couple minutes to write myself a story to read back the next day.
