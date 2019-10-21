@@ -1,4 +1,7 @@
-
+- [Svelte Cybernetically enhanced web apps](#svelte-cybernetically-enhanced-web-apps)
+  - [What is Virtual DOM](#what-is-virtual-dom)
+  - [Reasons why](#reasons-why)
+  - [Boilerplate Research](#boilerplate-research)
 
 # Svelte Cybernetically enhanced web apps
 
@@ -39,6 +42,8 @@ Every Virtual DOM Object is mapped with the Real DOM Objects. Instead of Manipul
 ## Boilerplate Research
 
 Svelte has a standard boilerplate on there github repository. In articles I read about this framework they always tell you that you don't really need a boilerplate for svelte or they just don't want you to use one, but of course you can always make one yourself. I used the standard boilerplate that they made for Svelte projects. I made my own template on github with this boilerplate and changed the map structure and added a couple extensions like linters and a testing server. In the future there will be more added to this template, but for now I want to start coding and figure out how Svelte works.
+
+![Pankod](https://madewithnetwork.ams3.cdn.digitaloceanspaces.com//spatie-space-production/3505/svelte-boilerplate.jpg)
 
 Svelte also has a popular boilerplate that a lot of people use that work with Svelte. It is called [Pankod](https://pankod.github.io/svelte-boilerplate/docs/structure) I didn't want to use this because it had a lot of features I did not know anything about and if I needed to explain them I would probably fail my course. This is the setup of the boilerplate:
 
