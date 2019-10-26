@@ -30,3 +30,9 @@ This is the day in the week were we are totally free to do whatever we want. In 
 ## friday 18 Okt 2019
 
 This is the day of the first formative evaluation and I am behind with writing my wiki. So this day I will mostly focus on writing all my findings. I started with a good layout for my wiki page to make it readable and not lose the overview. Of course later on this course I will probably make iterations on this and find better ways to explain my progress. If get stuck writing my wiki page I will probably start with my application or start writing some wireframes **#thoughts #needvacation #beeerss**
+
+## Monday 21 Okt 2019
+
+## Friday 25 Okt 2019
+
+## Sunday 27 Okt 2019
