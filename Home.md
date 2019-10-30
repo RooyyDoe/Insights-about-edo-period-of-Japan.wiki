@@ -43,5 +43,8 @@ Finally I found the courage to start working on my code again and found out that
 ## Monday 28 Okt 2019
 I was panicing, because I didn't know what to do anymore and tried to fix it all by my own. I asked the teacher what I could do and he helped me out with asking my team. (Sometimes I am to scared to ask other people for help) They explained me how they structured their project and that gave me another sight on how I should do it. Also they told me I can just make an easy If/Else to filter my query on time periods.  #feelingbetter #muchtodo #4daysleft
 
-## Tuesday 28 Okt 2019
+## Tuesday 29 Okt 2019
+Today I wanted to try to work on components because I didn't know how they work exactly. When do I need to make a component and how much code can be in this component? I tried to add a component to my project and see how it worked. Finally with some help from Leroy I got my component working, but I still don't really understand the concept of a component I had the same issue when I was working with Vue on my internship. Tomorrow I want to try to get a better understanding of components and try to add this to my project. Next to this I styled my front-page and I am pretty happy with the outcome. The page is not responsive because That is like impossible with my concept and I want it to be landscape for bigger screens. #progress #feelingstressed #3daysleft
 
+
+## Wednesday 30 Okt 2019
