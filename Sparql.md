@@ -35,8 +35,9 @@ In this query I am asking for different types of data. The most important data t
 
 At first I wanted to give a detailed explanation of all the different objects that resulted from this query. However, due to the lack of information for certain objects, this was not possible. A lot of the objects did not have any description or some information was simply missing. When the database is further developed, more details can always be added to the visualization. For now the application will only include the title, the year and the image of the objects. 
 
-##Old Query
+## Old Query
 <details>
+
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -67,6 +68,7 @@ SELECT ?cho ?title ?materiaalLabel ?type ?img ?periode ?herkomstLabel ?jaartal W
    VALUES ?herkomstLabel { "Japan" } .
   
    FILTER langMatches(lang(?title), "ned")
-}
+   }
 ```
+
 </details>
