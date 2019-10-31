@@ -13,11 +13,13 @@ As framework I got assigned Svelte, we needed to do some research about the back
 
 Code examples: [Code](https://svelte.dev/examples#hello-world)
 
-Above all, Svelte.js is a Component Framework like React and Vue but with an important difference. React uses a technique called VirtualDOM which we will cover later in this article.
+Above all, Svelte.js is a Component Framework like React and Vue but with an important difference. React uses a technique called VirtualDOM. In simple terms, React allows us to write a state-driven code which gets converted by browser into ideal javascript code .it can be a pain because most of the conversion happens in the browser whereas svelte converts the code into ideal javascript code at build time rather than doing it at run-time. 
 
-In simple terms, React allows us to write a state-driven code which gets converted by browser into ideal javascript code .it can be a pain because most of the conversion happens in the browser whereas svelte converts the code into ideal javascript code at build time rather than doing it at run-time. 
+## [Bad Bitch Harris](https://twitter.com/Rich_Harris)
 
-## What is Virtual DOM
+This is the creator of Svelte and of course he did not do it alone, he and the community of svelte helped with this project. This open source framework is getting updates frequently. They are also telling that they want to add new features and that they are busy with implementing these features. Next to this Rich Harris is very active on hes twitter feed and tell a lot of new stuff about svelte there. There is also a github page and a discord server where you can ask certain questions about svelte and help to grow a community around this framework. Svelte is also very open to the people that want to help build on svelte and improve it.
+
+## [What is Virtual DOM](https://svelte.dev)
 
 Manipulating Real DOM is slow. Let’s say we have a list with ten items in it. When, one item gets changed, we need to re-render all the ten items. Consider in a modern website where we have lots of DOM manipulation which makes the application slow. 
 
@@ -25,7 +27,7 @@ To solve this problem, React Team came up with a solution of Virtual DOM which i
 
 Every Virtual DOM Object is mapped with the Real DOM Objects. Instead of Manipulating the Real DOM, Virtual DOM gets changed. 
 
-## Reasons why
+## [Reasons why developers think svelte is awesome](https://medium.com/@arxpoetica/top-5-reasons-you-should-use-svelte-on-your-current-project-right-now-e2f6835e904f)
 
 * As outlined above, Svelte is the framework that best meets the API of the web. It does it’s best to adhere to standard, and really only builds on what exists, doesn’t invent anything new like JSX.
 * Along with point 1, because Svelte follows the web’s lead, learning Svelte is ridiculously easy. It takes no longer than 5 minutes to grok, and no longer than an hour or so to get fully up and running.
