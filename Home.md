@@ -17,7 +17,7 @@ I want to keep this page up to date with my everyday work, struggles and progres
 
 ## Tuesday 15 Okt 2019
 
-This day we got introduced with the assignment and what we needed to do. The day started with a reminder and an wake up call in what we did in **Project Tech** After that we needed choose a framework that we wanted to work with. I went with the Svelte framework. The rest of the day I did research on different opinions from developers about the framework and tried out the tutorial. At the end of the day I started to setup the boilerplate for my project. **#newproject #excited #scared**
+This day we got introduced with the assignment and what we needed to do. The day started with a reminder and an wake up call in what we did in **Project Tech** After this we needed pick a framework that we wanted to do this project in. First I wanted to be save and pick Vue, because I already have worked with this framework on my internship. But at the end I wanted to be a bit challenged and the teacher told us that it is smart to have more experience with multiple frameworks than only one. So finally I picked [Svelte](https://github.com/RooyyDoe/frontend-applications/wiki/Framework-research-(Svelte)) to do this project with. The rest of the day I did research on different opinions from developers about the framework and tried out the [Svelte Tutorial](https://svelte.dev/tutorial/basics). At the end of the day I started to setup the boilerplate for my project. **#NewProject #excited #ButAlsoScared**
 
 ## Wednesday 16 Okt 2019
 
