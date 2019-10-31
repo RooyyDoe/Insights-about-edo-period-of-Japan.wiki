@@ -9,6 +9,6 @@
   * [Concept idea](https://github.com/RooyyDoe/frontend-applications/wiki/Concept-idea)
   * [Wireframes](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
 * Tech
-  * [Sparql](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
+  * [Sparql](https://github.com/RooyyDoe/frontend-applications/wiki/sparql)
   * [Svelte](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
 * [Zelf Reflectie](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
