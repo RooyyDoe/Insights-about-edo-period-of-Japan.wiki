@@ -11,5 +11,4 @@
 * Tech
   * [Sparql](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
   * [Svelte](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
-  * [Visual Studio Code](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
-  * [Components](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
+* [Zelf Reflectie](https://github.com/RooyyDoe/frontend-applications/wiki/Wireframes)
