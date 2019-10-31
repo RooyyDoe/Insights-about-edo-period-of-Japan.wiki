@@ -1,4 +1,4 @@
-# Japan Introduction
+# [Japan Introduction](https://en.wikipedia.org/wiki/Edo_period)
 
 In the 17th century, after many decades of civil unrest, the Tokugawa Shogunate (the last feudal Japanese government), established a new military-led dynastic government. This heralded a long period of political peace and stability which lasted until 1868. During this time Japan was not under the influence of foreign powers which facilitated the expansion of the indigenous culture.
 
