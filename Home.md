@@ -21,7 +21,7 @@ This day we got introduced with the assignment and what we needed to do. The day
 
 ## Wednesday 16 Okt 2019
 
-This day we had free time to work on the project and no lectures in the morning. The only thing we had was a pitch talk with the commissioner about our concept and if this will work. So in the morning I tried to figure out a concept that I could use for this project. After the pitch talk I got some feedback on my concept and then I wanted to change it up but didn't know how. So the rest of the day I worked on my concept and finally came up with a good concept that I can use for this project. **#longday #brainfarts #struggles**
+This day we had free time to work on the project and no lectures in the morning. The only thing we had was a pitch talk with the commissioner about our concept and if this was a use-full [concept](https://github.com/RooyyDoe/frontend-applications/wiki/Concept-idea). So this the morning I kept working on the concept till I needed to pitch it. After the pitch talk I got some feedback on my concept and then I wanted to change it up but didn't know where to start. So the rest of the day I worked on my concept and finally came up with a good concept that I can use for this project. **#longday #brainfarts #struggles**
 
 ## Thursday 17 Okt 2019
 
