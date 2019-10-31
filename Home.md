@@ -61,3 +61,11 @@ Today I wanted to try to work on my [Svelte components](https://github.com/Rooyy
 
 
 ## Wednesday 30 Okt 2019
+Today I want to finish the last bit of styling of my application so that I can focus on some javascript tomorrow. I am happy with the styling results I made, they look almost exactly like the drawings I did for sketching my concept. In the afternoon when I was done with styling my page I started on fixing my readme and trying to compare it with readme's that were shared in the slack. At the end of the day I was started on remaking my query and trying to make it less of a mess and removed some variables that I did not use anymore in my project.
+
+**#TheEndIsNear #Stressed #2daysleft**
+
+## Wednesday 31 Okt 2019
+The plan of today is to try to filter the objects on year periods. I want to handle this client side, because I think this was a bigger challenge (And yes it was). I tried to extract data in a new array with only the years out of the origin data. This finally worked out and I was able to see the changes happen on the html in my component, but then I got stuck and asked the teacher for help. This also did not work out in my favour, because he did not know enough about the framework and he wanted me to figure it out myself. So I worked on this the whole day and even asked a developer friend of mine to help me with this problem. In the evening I did most of the finishing touches of my wiki page.
+
+**#PresentationTime #Sweat #1dayleft**
