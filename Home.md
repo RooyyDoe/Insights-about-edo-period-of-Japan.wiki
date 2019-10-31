@@ -29,12 +29,13 @@ This day we had free time to work on the project and no lectures in the morning.
 
 ## Thursday 17 Okt 2019
 
-This is the day in the week were we are totally free to do whatever we want. In the morning I started to figure out what kinda query I need to get my data out of the database. We needed to do this with sparql, at first I was kinda scared that I would have a lot of struggles while trying this. I started with the basics of the language and I learned it pretty quick and really liked to try out more then only what I needed. In this I kinda lost the time and helped a bit too much people with their problems. I think this is the reason why I am a bit behind. 
+On Thursdays we are free to do whatever we want and work mostly just work on your project without having any college or presentations. In the morning I started to figure out what query I need to create for getting my data out of the database. We are assigned to do this with [sparql](https://github.com/RooyyDoe/frontend-applications/wiki/Sparql), at first I was kinda scared that I would have a lot of struggles while trying this. I started with the basics of the language and the learning curve was not that hard after all. After I was done with my query people and my team started to ask me questions about how I did certain things with my query. Because of this I lost time that day and it suddenly was almost at the end of the day. at least I finished my query and made other people happy with solving there problems.
+
 **#stressed #happy #sparqlpro**
 
 ## friday 18 Okt 2019
 
-This is the day of the first formative evaluation and I am behind with writing my wiki. So this day I will mostly focus on writing all my findings. I started with a good layout for my wiki page to make it readable and not lose the overview. Of course later on this course I will probably make iterations on this and find better ways to explain my progress. If get stuck writing my wiki page I will probably start with my application or start writing some wireframes 
+This is the day of the first formative evaluation and I am still trying to figure out what kind of layout I want for the Wiki page. So this day I will mostly focus on writing my wiki page. I started with making a good layout for my page to make it readable and not lose the overview. Maybe later in this course I will probably make iterations on this and find better ways to explain my progress. If I get stuck writing my wiki page I will probably start with my application or start drawing some wireframes to get a better idea of my own concept. After the evaluation where I told how much progress I have made the teacher told me that I needed to stop focussing on writing my wiki/readme or read docs about svelte and start programming.
 
 **#thoughts #needvacation #beeerss**
 
