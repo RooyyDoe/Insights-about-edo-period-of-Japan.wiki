@@ -11,4 +11,4 @@
 * Tech
   * [Sparql](https://github.com/RooyyDoe/frontend-applications/wiki/sparql)
   * [Svelte](https://github.com/RooyyDoe/frontend-applications/wiki/svelte-reflection)
-* [Zelf Reflectie](https://github.com/RooyyDoe/frontend-applications/wiki/Zelf-Reflectie)
+* [Self Reflection](https://github.com/RooyyDoe/frontend-applications/wiki/Zelf-Reflectie)
