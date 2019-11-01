@@ -3,7 +3,7 @@ Svelte is a modern javascript compiler that allows users to write a javascript c
 
 # Pros and Cons 
 
-###Pros
+### Pros
 * Very small compiled code size
 * Great help on their Discord channel
 * Super small bundles
@@ -12,7 +12,7 @@ Svelte is a modern javascript compiler that allows users to write a javascript c
 * Natural component model
 * Easy to learn (Ish)
 
-###Cons
+### Cons
 * Limited third party modules to use
 * Still new and needs the community to build it up
 * Testing / testability 
